@@ -9,7 +9,13 @@ All notable changes to this project will be documented in this file.
 - Added platform-specific guidelines for Facebook, Instagram, and Google Business.
 - Added content branding guide and seller outreach scripts.
 
-## [1.1.0] - 2026-06-16 (Current Session)
+## [1.2.0] - 2026-06-16 (Current Session)
+### Added
+- Documented strategy guidelines for missing platforms: TikTok, X, LinkedIn, Pinterest, YouTube, and Nextdoor.
+- Drafted initial content templates for "New Listing", "Just Sold", and "Market Update" posts in `content/templates.md`.
+- Drafted copy for the "Free Home Valuation" landing page in `content/landing-pages.md`.
+
+## [1.1.0] - 2026-06-16
 ### Added
 - Created `ROADMAP.md` outlining the 4-phase deployment strategy.
 - Created `TODO.md` for granular immediate tasks.

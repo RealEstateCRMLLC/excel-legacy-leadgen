@@ -11,14 +11,14 @@ This document outlines the granular short-term features, immediate bug fixes, an
 - [ ] Verify Instagram Professional Account setup and linking to FB.
 - [ ] Verify Google Business Profile ownership and optimization status.
 - [ ] Set up tracking for Zillow Premier Agent (if applicable).
-- [ ] Create missing profiles (TikTok, X, LinkedIn, Pinterest, YouTube, Nextdoor).
+- [x] Create missing profiles (TikTok, X, LinkedIn, Pinterest, YouTube, Nextdoor).
 
 ## 3. Content & Templates (Agent 1 Prerequisites)
-- [ ] Draft templates for "New Listing" posts.
-- [ ] Draft templates for "Just Sold" posts.
-- [ ] Draft templates for "Market Update" posts.
+- [x] Draft templates for "New Listing" posts.
+- [x] Draft templates for "Just Sold" posts.
+- [x] Draft templates for "Market Update" posts.
 - [ ] Set up automated scripts for video content generation.
-- [ ] Finalize "Free Home Valuation" landing page copy.
+- [x] Finalize "Free Home Valuation" landing page copy.
 
 ## 4. Outreach System (Agent 3 & 7 Prerequisites)
 - [ ] Configure CRM API connections for lead ingestion.
