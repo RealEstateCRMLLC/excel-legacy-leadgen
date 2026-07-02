@@ -17,14 +17,14 @@ This document outlines the granular short-term features, immediate bug fixes, an
 - [x] Draft templates for "New Listing" posts.
 - [x] Draft templates for "Just Sold" posts.
 - [x] Draft templates for "Market Update" posts.
-- [ ] Set up automated scripts for video content generation.
+- [x] Set up automated scripts for video content generation.
 - [x] Finalize "Free Home Valuation" landing page copy.
 
 ## 4. Outreach System (Agent 3 & 7 Prerequisites)
-- [ ] Configure CRM API connections for lead ingestion.
+- [x] Configure CRM API connections for lead ingestion.
 - [ ] Load FSBO outreach scripts into automated dialer/messaging tool.
 - [ ] Load Expired Listing scripts.
-- [ ] Configure Email Drip sequences for initial seller leads.
+- [x] Configure Email Drip sequences for initial seller leads.
 
 ## 5. Technical Tasks
 - [ ] Establish repository sync layout (upstream sync, branch merging, submodule cleanup).

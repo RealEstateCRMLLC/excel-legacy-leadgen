@@ -9,7 +9,13 @@ All notable changes to this project will be documented in this file.
 - Added platform-specific guidelines for Facebook, Instagram, and Google Business.
 - Added content branding guide and seller outreach scripts.
 
-## [1.2.0] - 2026-06-16 (Current Session)
+## [1.3.0] - 2026-06-16 (Current Session)
+### Added
+- Created `scripts/video-automation-blueprint.md` for FFmpeg/Remotion pipeline.
+- Created `content/email-drip-seller.md` containing a 5-touch seller lead nurture sequence.
+- Created `scripts/crm-integration-guide.md` to map out inbound and outbound lead ingestion.
+
+## [1.2.0] - 2026-06-16
 ### Added
 - Documented strategy guidelines for missing platforms: TikTok, X, LinkedIn, Pinterest, YouTube, and Nextdoor.
 - Drafted initial content templates for "New Listing", "Just Sold", and "Market Update" posts in `content/templates.md`.
