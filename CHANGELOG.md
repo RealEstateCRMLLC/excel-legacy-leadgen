@@ -9,7 +9,15 @@ All notable changes to this project will be documented in this file.
 - Added platform-specific guidelines for Facebook, Instagram, and Google Business.
 - Added content branding guide and seller outreach scripts.
 
-## [1.3.0] - 2026-06-16 (Current Session)
+## [1.4.0] - 2026-06-16 (Current Session)
+### Added
+- Created `config/dialer-config.md` mapping out FSBO and Expired script injection.
+- Created `scripts/sync-repo.sh` to automate repository sanitization (sync, merge, clean).
+- Created `scripts/pre-commit-hook.sh` to enforce `VERSION.md` bump checks.
+- Created `config/local-env-setup.md` outlining local testing for AI agents.
+- Created `content/ui-mockups.md` with wireframes for the Home Valuation Calculator and Buyer Quiz.
+
+## [1.3.0] - 2026-06-16
 ### Added
 - Created `scripts/video-automation-blueprint.md` for FFmpeg/Remotion pipeline.
 - Created `content/email-drip-seller.md` containing a 5-touch seller lead nurture sequence.
