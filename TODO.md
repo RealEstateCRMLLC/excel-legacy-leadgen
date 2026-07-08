@@ -22,12 +22,12 @@ This document outlines the granular short-term features, immediate bug fixes, an
 
 ## 4. Outreach System (Agent 3 & 7 Prerequisites)
 - [x] Configure CRM API connections for lead ingestion.
-- [ ] Load FSBO outreach scripts into automated dialer/messaging tool.
-- [ ] Load Expired Listing scripts.
+- [x] Load FSBO outreach scripts into automated dialer/messaging tool.
+- [x] Load Expired Listing scripts.
 - [x] Configure Email Drip sequences for initial seller leads.
 
 ## 5. Technical Tasks
-- [ ] Establish repository sync layout (upstream sync, branch merging, submodule cleanup).
-- [ ] Set up automated git hooks for version bumping (referencing `VERSION.md`).
-- [ ] Configure local environment for testing AI agent outputs before deployment.
-- [ ] Create UI mockups/wireframes for any user-facing tools (e.g., Home Valuation calculator).
+- [x] Establish repository sync layout (upstream sync, branch merging, submodule cleanup).
+- [x] Set up automated git hooks for version bumping (referencing `VERSION.md`).
+- [x] Configure local environment for testing AI agent outputs before deployment.
+- [x] Create UI mockups/wireframes for any user-facing tools (e.g., Home Valuation calculator).
