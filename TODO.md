@@ -1,33 +1,25 @@
-# IMMEDIATE TODO LIST
+# IMMEDIATE TODO LIST (PHASE 3: LEAD GEN & SOFTWARE INIT)
 
-This document outlines the granular short-term features, immediate bug fixes, and explicit tasks required to bootstrap the real estate marketing system.
+This document outlines the granular short-term features and immediate technical tasks required to deploy Phase 3 of the real estate marketing system.
 
-## 1. Documentation & Governance
-- [x] Create `VISION.md`, `MEMORY.md`, `DEPLOY.md`, `IDEAS.md`, `CHANGELOG.md`, and `VERSION.md`.
-- [x] Create `ROADMAP.md` and `TODO.md`.
+## 1. Outbound & Lead Gen Automation (Agent 3 & 4)
+- [ ] Deploy Agent 3 subagents (FSBO, Expired, Circle Prospecting, Probate) to the automated dialer.
+- [ ] Activate Agent 4 for continuous review generation and Google local pack optimization.
+- [ ] Verify lead ingestion flow from dialer disposition to CRM tag.
 
-## 2. Platform Setup & Optimization (Agent 2 Prerequisites)
-- [ ] Verify Facebook Business Page setup and connectivity.
-- [ ] Verify Instagram Professional Account setup and linking to FB.
-- [ ] Verify Google Business Profile ownership and optimization status.
-- [ ] Set up tracking for Zillow Premier Agent (if applicable).
-- [x] Create missing profiles (TikTok, X, LinkedIn, Pinterest, YouTube, Nextdoor).
+## 2. Paid Ads Infrastructure (Agent 5)
+- [ ] Draft blueprint for Facebook/Instagram Lead Ads.
+- [ ] Draft blueprint for Google Local Search Ads.
+- [ ] Document Zillow Premier Agent ROI tracking strategy.
+- [ ] Initiate Agent 5 operations utilizing these blueprints.
 
-## 3. Content & Templates (Agent 1 Prerequisites)
-- [x] Draft templates for "New Listing" posts.
-- [x] Draft templates for "Just Sold" posts.
-- [x] Draft templates for "Market Update" posts.
-- [x] Set up automated scripts for video content generation.
-- [x] Finalize "Free Home Valuation" landing page copy.
+## 3. Video Engine Implementation
+- [ ] Initialize Node/React environment (`video-engine/`) for FFmpeg and Remotion.
+- [ ] Build base Remotion React component for the "Just Listed" video template.
+- [ ] Write data extraction wrapper script for MLS/CRM to Remotion.
 
-## 4. Outreach System (Agent 3 & 7 Prerequisites)
-- [x] Configure CRM API connections for lead ingestion.
-- [x] Load FSBO outreach scripts into automated dialer/messaging tool.
-- [x] Load Expired Listing scripts.
-- [x] Configure Email Drip sequences for initial seller leads.
-
-## 5. Technical Tasks
-- [x] Establish repository sync layout (upstream sync, branch merging, submodule cleanup).
-- [x] Set up automated git hooks for version bumping (referencing `VERSION.md`).
-- [x] Configure local environment for testing AI agent outputs before deployment.
-- [x] Create UI mockups/wireframes for any user-facing tools (e.g., Home Valuation calculator).
+## 4. Frontend UI Mockups
+- [ ] Initialize Next.js environment (`ui-app/`) for translating wireframes to code.
+- [ ] Build the interactive "Free Home Valuation" capture form.
+- [ ] Build the interactive "Dream Home Finder" buyer quiz.
+- [ ] Connect UI forms to the local mock CRM webhook.

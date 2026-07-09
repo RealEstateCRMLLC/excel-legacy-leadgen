@@ -9,7 +9,13 @@ All notable changes to this project will be documented in this file.
 - Added platform-specific guidelines for Facebook, Instagram, and Google Business.
 - Added content branding guide and seller outreach scripts.
 
-## [1.4.0] - 2026-06-16 (Current Session)
+## [1.5.0] - 2026-06-16 (Current Session)
+### Added
+- Updated `ROADMAP.md` to formally mark Phase 1 and Phase 2 as complete.
+- Rewrote `TODO.md` with a completely new set of granular tasks for Phase 3 (Lead Gen & Software Initialization).
+- Bootstrapped Node environments for `video-engine/` and `ui-app/` directories.
+
+## [1.4.0] - 2026-06-16
 ### Added
 - Created `config/dialer-config.md` mapping out FSBO and Expired script injection.
 - Created `scripts/sync-repo.sh` to automate repository sanitization (sync, merge, clean).
