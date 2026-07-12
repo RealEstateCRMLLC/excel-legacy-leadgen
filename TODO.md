@@ -8,9 +8,9 @@ This document outlines the granular short-term features and immediate technical 
 - [ ] Verify lead ingestion flow from dialer disposition to CRM tag.
 
 ## 2. Paid Ads Infrastructure (Agent 5)
-- [ ] Draft blueprint for Facebook/Instagram Lead Ads.
-- [ ] Draft blueprint for Google Local Search Ads.
-- [ ] Document Zillow Premier Agent ROI tracking strategy.
+- [x] Draft blueprint for Facebook/Instagram Lead Ads.
+- [x] Draft blueprint for Google Local Search Ads.
+- [x] Document Zillow Premier Agent ROI tracking strategy.
 - [ ] Initiate Agent 5 operations utilizing these blueprints.
 
 ## 3. Video Engine Implementation

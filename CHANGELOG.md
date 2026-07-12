@@ -9,7 +9,14 @@ All notable changes to this project will be documented in this file.
 - Added platform-specific guidelines for Facebook, Instagram, and Google Business.
 - Added content branding guide and seller outreach scripts.
 
-## [1.5.0] - 2026-06-16 (Current Session)
+## [1.6.0] - 2026-06-16 (Current Session)
+### Added
+- Created `campaigns/` directory.
+- Authored `campaigns/meta-ads-blueprint.md` for FB/IG Lead generation strategies.
+- Authored `campaigns/google-ads-blueprint.md` for Search and LSA strategies.
+- Authored `campaigns/zillow-roi-strategy.md` outlining speed-to-lead and ROI conversion funnels.
+
+## [1.5.0] - 2026-06-16
 ### Added
 - Updated `ROADMAP.md` to formally mark Phase 1 and Phase 2 as complete.
 - Rewrote `TODO.md` with a completely new set of granular tasks for Phase 3 (Lead Gen & Software Initialization).
