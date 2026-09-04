@@ -1,0 +1,14 @@
+▲ Next.js 16.3.4 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 515ms
+✓ Running next.config.mjs took 24ms
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+
+ GET /home-valuation 200 in 1381ms (next.js: 1336ms, application-code: 46ms)
+ GET /home-valuation 200 in 46ms (next.js: 14ms, application-code: 33ms)
+ GET /dream-home-finder 200 in 567ms (next.js: 541ms, application-code: 26ms)
